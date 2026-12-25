@@ -6,6 +6,16 @@ This ASI plugin re-enables the game's hidden `H2H Real` functionality, restoring
 
 Press **F8** to toggle the feature on or off while playing.
 
+## Comparison
+
+The following comparison shows the original game behavior alongside the restored H2H Real functionality.
+
+| With H2H Real (Enabled) | Without H2H Real (Disabled) |
+|:---:|:---:|
+| Original behavior | Restored behavior |
+
+![H2H Real Comparison](media/h2h-real-comparison.gif)
+
 ## Features
 
 - Restores the hidden **H2H Real** functionality.
@@ -75,16 +85,20 @@ The plugin also generates a `.log` file alongside the ASI module for basic debug
 
 ## Credits & Acknowledgements
 
-**Original discovery, research, testing and project direction:**  
+**Original discovery, research, testing and project direction:**
+
 [Splinter Cell Video Game Series](https://www.youtube.com/@SplinterCellVideoGameSeries) – Original discoverer and project creator.
 
-**AI-assisted reverse engineering and development:**  
+**AI-assisted reverse engineering and development:**
+
 Claude AI (Anthropic) – Assistance with investigating, understanding and implementing the restoration of H2H Real.
 
-**ASI Loader and camera-hooking reference:**  
+**ASI Loader and camera-hooking reference:**
+
 [ThirteenAG](https://github.com/ThirteenAG) – WidescreenFixesPack / Fusion Fix. Credit for the `version.dll` loader used with this project and the camera-hooking approach that served as a reference.
 
-**Documentation and README:**  
+**Documentation and README:**
+
 ChatGPT (OpenAI) – Assistance with project documentation and GitHub README preparation.
 
 Special thanks to the Splinter Cell modding community for keeping these games alive and making restorations like this possible.
