@@ -75,8 +75,8 @@ The plugin also generates a `.log` file alongside the ASI module for basic debug
 
 ## Credits & Acknowledgements
 
-**Original discovery, research, testing and project direction:**  
-Fourth Echelon
+**Original discovery, research, testing and project direction:**
+[Splinter Cell Video Game Series](https://www.youtube.com/@SplinterCellVideoGameSeries) – Original discoverer and project creator.
 
 **AI-assisted reverse engineering and development:**  
 Claude AI (Anthropic) – Assistance with investigating, understanding and implementing the restoration of H2H Real.
